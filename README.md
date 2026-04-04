@@ -4,7 +4,7 @@ A curated collection of projects advancing personalised AI from various directio
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/danielrosehill/Personal-AI-Resources)
 ![Maintenance](https://img.shields.io/badge/maintained-periodically-yellow)
-![Last Updated](https://img.shields.io/badge/last_updated-April_2025-blue)
+![Last Updated](https://img.shields.io/badge/last_updated-April_2026-blue)
 
 > **Note:** This index is periodically maintained and may not reflect the very latest state of every listed project. Last updated: **April 2025**.
 
@@ -18,13 +18,13 @@ A curated collection of projects advancing personalised AI from various directio
 | [Context Engineering](#context-engineering) | ![Count](https://img.shields.io/badge/projects-10-brightgreen) |
 | [Personal AI Assistants & OS](#personal-ai-assistants--os) | ![Count](https://img.shields.io/badge/projects-34-brightgreen) |
 | [Second Brain & Knowledge Management](#second-brain--knowledge-management) | ![Count](https://img.shields.io/badge/projects-17-brightgreen) |
-| [Personal Agents & Automation](#personal-agents--automation) | ![Count](https://img.shields.io/badge/projects-15-brightgreen) |
+| [Personal Agents & Automation](#personal-agents--automation) | ![Count](https://img.shields.io/badge/projects-16-brightgreen) |
 | [Personalization & User Modeling](#personalization--user-modeling) | ![Count](https://img.shields.io/badge/projects-4-brightgreen) |
 | [Email & Communication](#email--communication) | ![Count](https://img.shields.io/badge/projects-1-brightgreen) |
 | [Data & Information Management](#data--information-management) | ![Count](https://img.shields.io/badge/projects-1-brightgreen) |
 | [Resource Lists & Awesome Lists](#resource-lists--awesome-lists) | ![Count](https://img.shields.io/badge/projects-4-brightgreen) |
 
-**Total: ![Total](https://img.shields.io/badge/total_projects-107-blue)**
+**Total: ![Total](https://img.shields.io/badge/total_projects-108-blue)**
 
 ---
 
@@ -159,6 +159,7 @@ Agent frameworks, task automation, and AI-driven personal workflows.
 | [PersonalAgentKit](https://github.com/gbelinsky/PersonalAgentKit) | Seed for growing a personal AI that improves through use |
 | [gsv](https://github.com/deathbyknowledge/gsv) | Personal cloud AI computer platform |
 | [CLAWG](https://github.com/gquthier/CLAWG) | Open-source personal agent framework with native shared Obsidian second brain |
+| ⭐ [hermes-agent](https://github.com/NousResearch/hermes-agent) | Open-source autonomous AI agent framework from NousResearch built on Hermes models |
 
 ## Personalization & User Modeling
 
