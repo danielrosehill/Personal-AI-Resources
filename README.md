@@ -53,6 +53,7 @@ Systems for giving AI agents durable, long-term memory — from universal memory
 | [persistent-ai-memory](https://github.com/savantskie/persistent-ai-memory) | Persistent local memory for AI, LLMs, or Copilot in VS Code |
 | [personal-graph](https://github.com/Technoculture/personal-graph) | Simple graph memory for AI applications |
 | [personal-ai-memory](https://github.com/marswangyang/personal-ai-memory) | Chrome extension that passively captures AI conversations into a private memory graph |
+| [Screenpipe](https://screenpipe.com) | Local-first computer history that gives AI agents searchable screen and audio context |
 | [openamnesia](https://github.com/vincentkoc/openamnesia) | Continual learning context engine that securely extracts memory from real activity |
 | [memory-library](https://github.com/fikrimastor/memory-library) | MCP server to store your context like a personal journal |
 
