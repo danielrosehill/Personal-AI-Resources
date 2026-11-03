@@ -1,5 +1,7 @@
 # Personal AI Resources
 
+**Write-up:** [My curated AI indexes on GitHub: what each list covers](https://blog.danielrosehill.com/posts/curated-ai-indexes-awesome-lists-agents-evals-voice-au87cm/)
+
 A curated collection of projects advancing personalised AI from various directions — memory systems, context engineering, personal assistants, second brain tools, and more.
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/danielrosehill/Personal-AI-Resources)
