@@ -115,6 +115,7 @@ Full-featured personal AI systems, operating systems, and assistant platforms.
 | [aissist](https://github.com/albertnahas/aissist) | Local-first, AI-powered CLI personal assistant for goals, reflections, and context |
 | [doris](https://github.com/ascottbell/doris) | Personal AI assistant framework with proactive intelligence and memory-driven context |
 | [residuum](https://github.com/Grizzly-Endeavors/residuum) | Sessionless personal AI agent — one continuous thread, no context loss |
+| [Off Grid AI Desktop](https://github.com/off-grid-ai/off-grid-ai-desktop) | Private on-device AI suite for macOS - local LLM chat via llama.cpp, image generation, voice transcription with whisper, memory/RAG search, clipboard manager, encrypted vault, and MCP connectors. No account, no telemetry, no cloud |
 
 ## Second Brain & Knowledge Management
 
